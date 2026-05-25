@@ -1,25 +1,17 @@
 services:
-  website:
+  stylistkanataliakopacz:
     image: ghcr.io/larswillrich/nataliakopaczstylistka:latest
-    pull_policy: always
-    container_name: nataliakopacz-website
     restart: unless-stopped
-    ports:
-      - "8080:80"
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.stylistkanataliakopacz.rule=Host(`stylistkanataliakopacz.pl`)
+      - traefik.http.routers.stylistkanataliakopacz.tls=true
+      - traefik.http.routers.stylistkanataliakopacz.entrypoints=web,websecure
+      - traefik.http.routers.stylistkanataliakopacz.tls.certresolver=mytlschallenge
+      - traefik.http.services.stylistkanataliakopacz.loadbalancer.server.port=80
     networks:
-      - web
-    healthcheck:
-      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 10s
-    logging:
-      driver: "json-file"
-      options:
-        max-size: "10m"
-        max-file: "3"
+      - traefik-proxy
 
 networks:
-  web:
-    driver: bridge
+  traefik-proxy:
+    external: true
