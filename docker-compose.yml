@@ -1,9 +1,7 @@
 services:
   website:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: nataliakopacz-website:latest
+    image: ghcr.io/larswillrich/nataliakopaczstylistka:latest
+    pull_policy: always
     container_name: nataliakopacz-website
     restart: unless-stopped
     ports:
