@@ -1,0 +1,73 @@
+1. Общая концепция сайта
+
+Позиционирование:
+👉 не просто стилист
+👉 а персональный стилист для мужчин с уровнем выше среднего
+
+Ключевая идея:
+
+«Я не подбираю одежду -
+я создаю образ, который работает на тебя»
+
+2. Визуальный стиль сайта
+
+Цвета:
+
+чёрный (#0B0B0B)
+молочный / айвори (#F5F3F0)
+тёплый серый (#BFBFBF)
+акцент — тёмный шоколад / коньячный
+
+Шрифты:
+
+Заголовки: элегантный serif (как мой логотип NK Personal Men’s Stylist)
+Текст: чистый sans-serif
+Подписи: тонкий курсив (как в логотипе)
+
+Общий вайб:
+
+много воздуха
+крупные отступы
+минимум текста, максимум смысла
+фото как в бутиках (как я уже выслала)
+
+‼️Что сделает сайт дорогим:
+
+минимум текста
+крупные фото
+анимации (плавное появление)
+чёрный + молочный фон
+идеальная типографика
+
+3. Структура сайта
+
+  3.1  Главный экран (моё фото)
+Текст:
+
+Natalia Kopacz
+Personal Men’s Stylist
+
+Style that speaks before you do
+
+Кнопки:
+
+Записаться
+Узнать услуги
+
+  3.2 Обо мне 
+Текст: 
+
+Pomagam mężczyznom wyglądać pewnie, nowocześnie i adekwatnie do sytuacji - bez zbędnych zakupów i bez chaosu w decyzjach. Tworzę styl, który upraszcza codzienność i wzmacnia wizerunek zarówno w biznesie, jak i w życiu prywatnym.
+
+Pracuję konkretnie i strategicznie. Analizuję Twoją garderobę, buduję spójne zestawy, wskazuję brakujące elementy i prowadzę zakupy. Jeśli potrzebujesz szybkiego efektu, oferuję również ekspresowy shopping - precyzyjne rozwiązanie, które w krótkim czasie porządkuje Twój styl.
+
+Moje doświadczenie zawodowe zaczęło się w branży beauty. Jako stylistka ślubna pracowałam z wizerunkiem kobiet i mężczyzn, tworząc makijaże oraz fryzury dla panien i panów młodych. Następnie specjalizowałam się w makijażu permanentnym, również dla mężczyzn - jako jedna z pierwszych w Warszawie wprowadziłam męski makijaż permanentny ust.
+
+Stylizacja męska była naturalnym i świadomym krokiem w moim rozwoju. Chciałam pracować z wizerunkiem bardziej kompleksowo - nie tylko na poziomie detalu, ale całej sylwetki i stylu życia.
+
+Dziś łączę doświadczenie estetyczne z analitycznym podejściem do stylu. Tworzę garderoby dopasowane do osobowości, celów i codziennych potrzeb. Bez przypadkowości. Bez nadmiaru. Z wyczuciem proporcji i detalu.
+
+
+7.  Сильный слоган 
+
+Style that works for you

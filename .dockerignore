@@ -1,0 +1,17 @@
+.git
+.gitignore
+.DS_Store
+**/.DS_Store
+.claude
+node_modules
+*.zip
+3_Leistungen
+4_Galerie
+5_Warum
+6_Kontakt
+Description.txt
+Description_de.txt
+Website-Briefing.md
+buildZip.md
+website-aenderungen.txt
+README.md

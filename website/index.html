@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natalia Kopacz — Personal Men's Stylist · Warszawa</title>
+<meta name="description" content="Personal Men's Stylist w Warszawie. Styl, który mówi za ciebie — zanim ty powiesz pierwsze słowo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Italiana&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+  :root{
+    --ink:#0B0B0B;
+    --paper:#F5F3F0;
+    --paper-2:#EFECE6;
+    --muted:#8A847C;
+    --rule:#D9D4CB;
+    --cognac:#6B4423;
+    --cognac-deep:#3D2817;
+    --cognac-soft:#A87B53;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;max-width:100%}
+  body{font-family:'Inter',system-ui,sans-serif;font-weight:300;font-size:15px;line-height:1.6;letter-spacing:.005em;overflow-x:clip}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .serif{font-family:'Cormorant Garamond',serif;font-weight:300;letter-spacing:-.01em}
+  .italic{font-family:'Italiana',serif;font-style:normal;letter-spacing:.02em}
+  .mono-caps{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+  .eyebrow{font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--cognac);font-weight:500}
+
+  /* ——— layout ——— */
+  .wrap{max-width:1440px;margin:0 auto;padding:0 48px}
+  @media (max-width:720px){.wrap{padding:0 22px}}
+
+  /* ——— nav ——— */
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:22px 48px;display:flex;align-items:center;justify-content:space-between;transition:background .35s ease,backdrop-filter .35s ease,padding .35s ease,border-color .35s ease;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(245,243,240,.88);backdrop-filter:saturate(140%) blur(14px);padding:14px 48px;border-bottom-color:var(--rule)}
+  @media (max-width:720px){nav,nav.scrolled{padding:16px 22px}}
+  .brand{display:flex;align-items:center;line-height:0}
+  .brand img{height:44px;width:auto;display:block;border-radius:4px}
+  @media (max-width:720px){.brand img{height:36px}}
+  nav ul{list-style:none;display:flex;gap:34px;align-items:center}
+  nav ul li a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);opacity:.7;transition:opacity .2s}
+  nav ul li a:hover{opacity:1;color:var(--cognac)}
+  @media (max-width:960px){nav ul{display:none}}
+  .lang{display:flex;gap:8px;align-items:center;font-size:11px;letter-spacing:.18em}
+  .lang button{background:none;border:none;cursor:pointer;font:inherit;padding:2px 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.18em}
+  .lang button.active{color:var(--ink)}
+  .lang span{opacity:.35}
+  .book-btn{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;background:var(--ink);color:var(--paper);font-size:11px;letter-spacing:.24em;text-transform:uppercase;border-radius:999px;transition:background .25s,transform .25s}
+  .book-btn:hover{background:var(--cognac-deep);transform:translateY(-1px)}
+  .book-btn svg{width:12px;height:12px}
+  nav .right{display:flex;gap:22px;align-items:center}
+
+  /* ——— hero ——— */
+  .hero{min-height:100vh;padding:120px 0 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end;position:relative;overflow:hidden}
+  @media (max-width:960px){.hero{grid-template-columns:1fr;padding:110px 0 40px;gap:40px}}
+  .hero-copy{padding-bottom:40px;position:relative}
+  .hero .signature{position:absolute;top:-80px;left:-4px;font-family:'Italiana',serif;font-size:140px;line-height:.85;color:var(--cognac-deep);opacity:.08;letter-spacing:-.02em;user-select:none;pointer-events:none}
+  @media (max-width:960px){.hero .signature{font-size:90px;top:-50px}}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(54px,8vw,116px);line-height:.94;letter-spacing:-.025em;margin-top:28px;color:var(--ink)}
+  .hero h1 em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-deep);letter-spacing:0}
+  .hero h1 .before{display:block}
+  .hero h1 .you{display:block;padding-left:.4em;font-style:italic}
+  .hero .sub{margin-top:34px;max-width:440px;font-size:15px;color:#2a2420;line-height:1.7;font-weight:300}
+  .hero .ctas{margin-top:44px;display:flex;gap:16px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;border-radius:999px;transition:all .25s ease;cursor:pointer;border:none;font-family:inherit}
+  .btn.primary{background:var(--ink);color:var(--paper)}
+  .btn.primary:hover{background:var(--cognac-deep);transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--paper)}
+  .btn .arrow{width:14px;height:14px;transition:transform .25s}
+  .btn:hover .arrow{transform:translateX(3px)}
+
+  .hero-image{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--paper-2)}
+  .hero-image img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);filter:contrast(.98) saturate(.92)}
+  .hero-image .badge{position:absolute;bottom:20px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:end;color:var(--paper);mix-blend-mode:difference}
+  .hero-image .badge .l{font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.9}
+  .hero-image .badge .r{font-family:'Italiana',serif;font-size:15px;letter-spacing:.1em}
+
+  .hero-meta{position:absolute;left:48px;bottom:60px;display:flex;gap:48px;align-items:center}
+  @media (max-width:960px){.hero-meta{position:static;padding:20px 0 0;margin-left:0;gap:28px;flex-wrap:wrap}}
+  .hero-meta .item{display:flex;flex-direction:column;gap:4px}
+  .hero-meta .item .k{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .hero-meta .item .v{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.01em}
+
+  .marquee{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow:hidden;margin-top:40px}
+  .marquee-track{display:flex;gap:60px;padding:22px 0;white-space:nowrap;animation:slide 50s linear infinite;font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:var(--cognac-deep);font-weight:400}
+  .marquee-track span{display:inline-flex;align-items:center;gap:60px}
+  .marquee-track .dot{width:5px;height:5px;background:var(--cognac);border-radius:50%}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ——— section scaffold ——— */
+  section{padding:140px 0;position:relative}
+  @media (max-width:720px){section{padding:90px 0}}
+  .sec-head{display:grid;grid-template-columns:1fr 2fr;gap:60px;margin-bottom:80px;align-items:end}
+  @media (max-width:960px){.sec-head{grid-template-columns:1fr;gap:28px;margin-bottom:50px}}
+  .sec-head .num{font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:.2em;color:var(--cognac);display:flex;align-items:center;gap:14px}
+  .sec-head .num::before{content:"";display:inline-block;width:40px;height:1px;background:var(--cognac)}
+  .sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.02em;margin-top:14px}
+  .sec-head h2 em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-deep)}
+  .sec-head .lede{font-size:15.5px;color:#2a2420;max-width:520px;line-height:1.7;justify-self:end}
+  @media (max-width:960px){.sec-head .lede{justify-self:start}}
+
+  /* ——— about ——— */
+  #about{background:var(--paper)}
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+  @media (max-width:960px){.about-grid{grid-template-columns:1fr;gap:40px}}
+  .about-img{aspect-ratio:4/5;overflow:hidden;position:relative}
+  .about-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+  .about-img .cap{position:absolute;left:-1px;bottom:20px;background:var(--paper);padding:10px 14px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--cognac)}
+  .about-text p{margin-bottom:22px;font-size:15.5px;line-height:1.75;color:#2a2420}
+  .about-text p:first-child::first-letter{font-family:'Cormorant Garamond',serif;font-size:58px;float:left;line-height:.8;padding:8px 12px 0 0;color:var(--cognac-deep);font-weight:300}
+  .about-quote{margin-top:40px;padding:28px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .about-quote p{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.35;font-style:italic;color:var(--ink)}
+  .about-quote p span{color:var(--cognac-deep)}
+  .credentials{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media (max-width:720px){.credentials{grid-template-columns:1fr 1fr}}
+  .credential .n{font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--cognac-deep);line-height:1;letter-spacing:-.02em}
+  .credential .l{margin-top:8px;font-size:11.5px;color:var(--muted);line-height:1.5}
+
+  /* ——— services ——— */
+  #services{background:var(--ink);color:var(--paper)}
+  #services .sec-head .num{color:var(--cognac-soft)}
+  #services .sec-head .num::before{background:var(--cognac-soft)}
+  #services .sec-head h2{color:var(--paper)}
+  #services .sec-head h2 em{color:var(--cognac-soft)}
+  #services .sec-head .lede{color:#C8C2B9}
+  .services-list{display:flex;flex-direction:column;border-top:1px solid rgba(245,243,240,.12)}
+  .service{display:grid;grid-template-columns:60px 1fr 1.5fr .8fr;gap:48px;padding:36px 0;border-bottom:1px solid rgba(245,243,240,.12);align-items:start;cursor:pointer;transition:padding .35s ease,background .35s ease}
+  @media (max-width:960px){.service{grid-template-columns:40px 1fr;gap:20px}}
+  .service:hover{padding:44px 16px 44px 0;background:linear-gradient(90deg,rgba(168,123,83,.05),transparent 70%)}
+  .service .idx{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--cognac-soft);letter-spacing:.2em}
+  .service h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.01em}
+  .service h3 .pl{display:block;font-family:'Italiana',serif;font-size:14px;letter-spacing:.2em;color:var(--cognac-soft);margin-top:8px;text-transform:uppercase}
+  .service .desc{color:#C8C2B9;font-size:14.5px;line-height:1.7}
+  @media (max-width:960px){.service .desc,.service .for{grid-column:2/3}}
+  .service .for{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cognac-soft);padding-top:6px;display:flex;align-items:start;gap:10px}
+  .service .for::before{content:"";width:28px;height:1px;background:var(--cognac-soft);margin-top:7px}
+  .service .body{display:grid;grid-template-columns:1.5fr .8fr;gap:48px;grid-column:2/5}
+  @media (max-width:960px){.service .body{grid-template-columns:1fr;grid-column:2/3;gap:18px}}
+  .service .body > .desc{grid-column:1}
+  .service .body > .for{grid-column:2}
+  @media (max-width:960px){.service .body > .for{grid-column:1}}
+  .process{display:none;grid-column:2/5;padding:10px 0 0;gap:18px}
+  @media (max-width:960px){.process{grid-column:2/3}}
+  .service[data-open="true"] .process{display:grid;grid-template-columns:repeat(3,1fr)}
+  @media (max-width:720px){.service[data-open="true"] .process{grid-template-columns:1fr}}
+  .process .step{padding:20px;background:rgba(245,243,240,.04);border:1px solid rgba(245,243,240,.08)}
+  .process .step .n{font-family:'Italiana',serif;font-size:13px;color:var(--cognac-soft);letter-spacing:.2em}
+  .process .step h4{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;margin:8px 0 8px}
+  .process .step p{font-size:13px;color:#C8C2B9;line-height:1.6}
+
+  /* ——— gallery ——— */
+  #gallery{background:var(--paper-2)}
+  .gallery-tabs{display:flex;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+  .gallery-tabs button{background:none;border:none;font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--muted);cursor:pointer;padding:8px 0;border-bottom:1px solid transparent;letter-spacing:.01em;transition:all .25s}
+  .gallery-tabs button.active{color:var(--ink);border-bottom-color:var(--cognac-deep)}
+  .gallery-tabs button em{font-family:'Italiana',serif;font-style:normal;margin-left:6px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cognac)}
+
+  .ba-wrap{position:relative}
+  .ba-nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+  .ba-nav .caption{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.01em}
+  .ba-nav .caption em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-deep);font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-left:10px}
+  .ba-nav .counter{font-family:'Italiana',serif;font-size:13px;letter-spacing:.2em;color:var(--muted)}
+  .ba-nav .counter b{color:var(--ink);font-weight:400}
+  .ba-controls{display:flex;gap:10px}
+  .ba-controls button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
+  .ba-controls button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .ba-controls svg{width:14px;height:14px}
+  .ba-slider{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--ink);user-select:none;touch-action:none}
+  @media (max-width:720px){.ba-slider{aspect-ratio:4/5}}
+  .ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba-after{clip-path:inset(0 0 0 50%);transition:clip-path .05s linear}
+  .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--paper);transform:translateX(-50%);pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+  .ba-handle::before{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:var(--paper);transform:translate(-50%,-50%);box-shadow:0 4px 20px rgba(0,0,0,.3)}
+  .ba-handle::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Inter',sans-serif;font-size:14px;letter-spacing:.3em;color:var(--ink);z-index:2;font-weight:500}
+  .ba-label{position:absolute;top:20px;padding:6px 14px;background:rgba(11,11,11,.6);color:var(--paper);font-size:10px;letter-spacing:.3em;text-transform:uppercase;backdrop-filter:blur(6px);z-index:3}
+  .ba-label.before{left:20px}
+  .ba-label.after{right:20px}
+  .ba-thumbs{display:flex;gap:10px;margin-top:20px;overflow-x:auto;padding-bottom:4px}
+  .ba-thumbs button{flex:0 0 auto;width:88px;aspect-ratio:1;background:var(--paper);border:1px solid var(--rule);cursor:pointer;padding:0;overflow:hidden;opacity:.55;transition:all .25s}
+  .ba-thumbs button.active{opacity:1;border-color:var(--ink)}
+  .ba-thumbs img{width:100%;height:100%;object-fit:cover}
+
+  .editorial{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  @media (max-width:720px){.editorial{grid-template-columns:1fr}}
+  .editorial figure{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--paper-2)}
+  .editorial figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .editorial figure:hover img{transform:scale(1.03)}
+  .editorial figcaption{position:absolute;bottom:20px;left:20px;right:20px;display:flex;justify-content:space-between;color:var(--paper);font-size:10px;letter-spacing:.3em;text-transform:uppercase;mix-blend-mode:difference}
+  .editorial figcaption em{font-family:'Italiana',serif;font-style:normal;font-size:13px;letter-spacing:.15em;text-transform:none}
+
+  /* ——— testimonials ——— */
+  #voices{background:var(--paper)}
+  .voices-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media (max-width:960px){.voices-grid{grid-template-columns:1fr}}
+  .voice{padding:40px 32px;background:var(--paper-2);border:1px solid var(--rule);position:relative;display:flex;flex-direction:column;gap:24px;min-height:360px}
+  .voice .q{font-family:'Italiana',serif;position:absolute;top:16px;right:24px;font-size:80px;color:var(--cognac-deep);opacity:.15;line-height:1;letter-spacing:-.05em}
+  .voice blockquote{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:22px;line-height:1.4;letter-spacing:-.005em;color:var(--ink);flex:1}
+  .voice .attr{display:flex;align-items:center;gap:14px;border-top:1px solid var(--rule);padding-top:20px}
+  .voice .attr .avatar{width:44px;height:44px;border-radius:50%;background:var(--cognac-deep);color:var(--paper);display:grid;place-items:center;font-family:'Italiana',serif;font-size:16px;letter-spacing:.05em}
+  .voice .attr .name{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.01em}
+  .voice .attr .role{font-size:11px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;margin-top:3px}
+
+  /* ——— why ——— */
+  #why{background:var(--paper-2);position:relative;overflow:hidden}
+  .why-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:80px;align-items:start}
+  @media (max-width:960px){.why-grid{grid-template-columns:1fr;gap:40px}}
+  .why-list{display:flex;flex-direction:column}
+  .why-item{display:grid;grid-template-columns:80px 1fr;gap:30px;padding:28px 0;border-top:1px solid var(--rule);align-items:start;cursor:pointer;transition:padding .25s}
+  .why-item:last-child{border-bottom:1px solid var(--rule)}
+  .why-item:hover{padding-left:10px}
+  .why-item .num{font-family:'Italiana',serif;font-size:28px;color:var(--cognac-deep);letter-spacing:.02em}
+  .why-item h3{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:26px;line-height:1.15;letter-spacing:-.005em;margin-bottom:8px}
+  .why-item p{color:#4a4037;line-height:1.6;font-size:14.5px;max-width:480px}
+  .why-motto{position:sticky;top:100px;padding:50px 40px;background:var(--ink);color:var(--paper);aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between}
+  .why-motto .tag{font-size:10px;letter-spacing:.32em;color:var(--cognac-soft);text-transform:uppercase}
+  .why-motto h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:42px;line-height:1.1;letter-spacing:-.015em}
+  .why-motto h3 em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-soft)}
+  .why-motto .foot{display:flex;justify-content:space-between;align-items:end;color:#C8C2B9;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+  .why-motto .foot em{font-family:'Italiana',serif;font-style:normal;font-size:22px;letter-spacing:.04em;color:var(--paper);text-transform:none}
+
+  /* ——— faq ——— */
+  #faq{background:var(--paper)}
+  .faq-list{max-width:900px;margin:0 auto;border-top:1px solid var(--rule)}
+  .faq-item{border-bottom:1px solid var(--rule);padding:26px 0}
+  .faq-q{display:flex;justify-content:space-between;align-items:start;gap:30px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(20px,2.2vw,26px);line-height:1.3;color:var(--ink);transition:color .25s;letter-spacing:-.005em}
+  .faq-q:hover{color:var(--cognac-deep)}
+  .faq-q .ico{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;transition:all .3s;position:relative}
+  .faq-q .ico::before,.faq-q .ico::after{content:"";position:absolute;background:var(--ink);transition:all .3s}
+  .faq-q .ico::before{width:12px;height:1px}
+  .faq-q .ico::after{width:1px;height:12px}
+  .faq-item[open] .faq-q .ico{background:var(--cognac-deep);border-color:var(--cognac-deep)}
+  .faq-item[open] .faq-q .ico::before{background:var(--paper)}
+  .faq-item[open] .faq-q .ico::after{height:0}
+  .faq-a{overflow:hidden}
+  .faq-item[open] .faq-a{margin-top:18px}
+  .faq-q{list-style:none}
+  .faq-q::-webkit-details-marker{display:none}
+  .faq-a p{color:#4a4037;font-size:14.5px;line-height:1.75;max-width:720px}
+
+  /* ——— contact ——— */
+  #contact{background:var(--ink);color:var(--paper);padding:160px 0 80px}
+  #contact .sec-head .num{color:var(--cognac-soft)}
+  #contact .sec-head .num::before{background:var(--cognac-soft)}
+  #contact .sec-head h2{color:var(--paper)}
+  #contact .sec-head h2 em{color:var(--cognac-soft)}
+  #contact .sec-head .lede{color:#C8C2B9}
+  .contact-hero{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(60px,10vw,180px);line-height:.9;letter-spacing:-.03em;margin:40px 0 80px;color:var(--paper)}
+  .contact-hero em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-soft)}
+  .contact-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:80px;align-items:start}
+  @media (max-width:960px){.contact-grid{grid-template-columns:1fr;gap:40px}}
+  .channels{display:flex;flex-direction:column}
+  .channel{display:grid;grid-template-columns:140px 1fr 40px;gap:20px;padding:26px 0;border-top:1px solid rgba(245,243,240,.14);align-items:center;color:var(--paper);transition:padding .3s}
+  .channel:last-child{border-bottom:1px solid rgba(245,243,240,.14)}
+  .channel:hover{padding-left:10px;background:linear-gradient(90deg,rgba(168,123,83,.08),transparent 50%)}
+  .channel .k{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--cognac-soft)}
+  .channel .v{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:-.005em;min-width:0;overflow-wrap:anywhere}
+  .channel .arr{opacity:.5;transition:all .3s}
+  .channel:hover .arr{opacity:1;transform:translateX(4px);color:var(--cognac-soft)}
+  @media (max-width:560px){
+    .channel{grid-template-columns:1fr;gap:6px}
+    .channel .arr{display:none}
+    .channel .v{font-size:20px}
+  }
+  .service-box{padding:34px;border:1px solid rgba(245,243,240,.14);background:rgba(245,243,240,.03)}
+  .service-box .t{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--cognac-soft);margin-bottom:16px}
+  .service-box h4{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px;line-height:1.3;margin-bottom:14px}
+  .service-box h4 em{font-family:'Italiana',serif;font-style:normal;color:var(--cognac-soft)}
+  .service-box p{color:#C8C2B9;font-size:13.5px;line-height:1.7}
+  .service-box .row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .chip{font-size:10px;letter-spacing:.28em;text-transform:uppercase;padding:8px 14px;border:1px solid rgba(245,243,240,.2);color:#C8C2B9;border-radius:999px}
+
+  footer{padding:60px 0 40px;background:var(--ink);color:#C8C2B9;border-top:1px solid rgba(245,243,240,.08)}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+  .foot .mark{font-family:'Italiana',serif;font-size:20px;color:var(--paper);text-transform:none;letter-spacing:.04em}
+
+  /* ——— reveal ——— */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+
+  /* mobile nav */
+  .burger{display:none;background:none;border:none;width:36px;height:36px;cursor:pointer;position:relative}
+  .burger span{display:block;width:22px;height:1px;background:var(--ink);margin:5px auto}
+  @media (max-width:960px){.burger{display:block}}
+  .mobile-nav{position:fixed;inset:0;background:var(--paper);z-index:100;display:none;flex-direction:column;padding:80px 30px 40px}
+  .mobile-nav.open{display:flex}
+  .mobile-nav a{font-family:'Cormorant Garamond',serif;font-size:32px;padding:14px 0;border-bottom:1px solid var(--rule);color:var(--ink)}
+  .mobile-nav .close{position:absolute;top:20px;right:20px;background:none;border:none;font-size:24px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<!-- ———————————————————— NAV ———————————————————— -->
+<nav id="nav">
+  <a href="#top" class="brand" aria-label="Natalia Kopacz — Personal Men's Stylist">
+    <img src="assets/logo.png" alt="Natalia Kopacz — Personal Men's Stylist">
+  </a>
+  <ul>
+    <li><a href="#about" data-i18n="nav.about">O mnie</a></li>
+    <li><a href="#services" data-i18n="nav.services">Usługi</a></li>
+    <li><a href="#gallery" data-i18n="nav.gallery">Galeria</a></li>
+    <li><a href="#voices" data-i18n="nav.voices">Opinie</a></li>
+    <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+  </ul>
+  <div class="right">
+    <a href="#contact" class="book-btn">
+      <span data-i18n="nav.book">Umów się</span>
+      <svg viewBox="0 0 12 12" fill="none"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1"/></svg>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="close" id="mobileClose">×</button>
+  <a href="#about" data-i18n="nav.about">O mnie</a>
+  <a href="#services" data-i18n="nav.services">Usługi</a>
+  <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
+  <a href="#voices" data-i18n="nav.voices">Opinie</a>
+  <a href="#why" data-i18n="nav.why">Dlaczego</a>
+  <a href="#faq" data-i18n="nav.faq">FAQ</a>
+  <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+</div>
+
+<!-- ———————————————————— HERO ———————————————————— -->
+<header id="top" class="wrap hero" data-screen-label="01 Hero">
+  <div class="hero-copy">
+    <span class="signature">Natalia</span>
+    <div class="eyebrow" data-i18n="hero.eyebrow">Warszawa · Online</div>
+    <h1>
+      <span class="before" data-i18n="hero.h1_1">Style that</span>
+      <span data-i18n="hero.h1_2">speaks</span>
+      <span class="you" data-i18n="hero.h1_3"><em>before</em> you do</span>
+    </h1>
+    <p class="sub" data-i18n="hero.sub">Nie dobieram tylko ubrań — Ja tworzę wizerunek, który kreuje nowego Ciebie. W biznesie i prywatnie, bez przypadkowości, bez nadmiaru, bez zbędnych dodatków.</p>
+    <div class="ctas">
+      <a href="#contact" class="btn primary"><span data-i18n="hero.cta1">Umów się</span> <svg class="arrow" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+      <a href="#services" class="btn ghost" data-i18n="hero.cta2">Poznaj usługi</a>
+    </div>
+  </div>
+  <div class="hero-image reveal">
+    <img src="assets/natalia-working-2.jpg" alt="Natalia Kopacz przy pracy" loading="eager">
+    <div class="badge">
+      <span class="l" data-i18n="hero.badgeL">Przymiarka · Showroom</span>
+      <span class="r italic">No. 01</span>
+    </div>
+  </div>
+</header>
+
+<div class="marquee reveal">
+  <div class="marquee-track">
+    <span data-i18n="marquee">Quiet Luxury · Personal Men's Styling · Warszawa · Online na świecie · PL · RU ·</span>
+    <span data-i18n="marquee">Quiet Luxury · Personal Men's Styling · Warszawa · Online na świecie · PL · RU ·</span>
+  </div>
+</div>
+
+<!-- ———————————————————— ABOUT ———————————————————— -->
+<section id="about" data-screen-label="02 O mnie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="about.num">01 — O mnie</span>
+        <h2 class="reveal" data-i18n="about.h2">Strategia<br>dla <em>garderoby.</em></h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="about.lede">Żadnych przypadkowych zakupów. Żadnej sezonowej mody, która jutro będzie passé. Pracuję konkretnie i kreatywnie, ale z planem, który łączy osobowość, cele i codzienność w jeden spójny obraz.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="assets/natalia-working-1.jpg" alt="Natalia Kopacz — przymiarka" loading="lazy">
+        <span class="cap" data-i18n="about.capHands">Praca · Przymiarka</span>
+      </div>
+
+      <div class="about-text reveal d1">
+        <p data-i18n="about.p1">Pomagam mężczyznom wyglądać pewnie, nowocześnie i adekwatnie do sytuacji — bez zbędnych zakupów i bez chaosu w decyzjach. Tworzę styl, który upraszcza codzienność i wzmacnia wizerunek — w biznesie i w życiu prywatnym.</p>
+        <p data-i18n="about.p2">Pracuję konkretnie i strategicznie. Analizuję twoją garderobę, buduję spójne zestawy, wskazuję brakujące elementy i prowadzę zakupy. Jeśli potrzebujesz szybkiego efektu, oferuję ekspresowy shopping — precyzyjne rozwiązanie, które w krótkim czasie porządkuje styl.</p>
+        <p data-i18n="about.p3">Moja droga zawodowa zaczęła się w branży beauty — stylizacja ślubna, potem makijaż permanentny. Jako jedna z pierwszych w Warszawie wprowadziłam męski makijaż permanentny. Stylizacja męska była naturalnym, świadomym kolejnym krokiem — z myślą o całym wizerunku, nie tylko o detalu.</p>
+
+        <div class="about-quote">
+          <p data-i18n="about.quote">„Bez przypadku. Bez nadmiaru. <span>Z wyczuciem proporcji i detalu."</span></p>
+        </div>
+
+        <div class="credentials">
+          <div class="credential"><div class="n">2</div><div class="l" data-i18n="about.credL2">Języki · PL · RU</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— SERVICES ———————————————————— -->
+<section id="services" data-screen-label="03 Usługi">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="svc.num">02 — Usługi</span>
+        <h2 class="reveal" data-i18n="svc.h2">Jak<br><em>pracujemy</em> razem.</h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="svc.lede">Cztery jasno zdefiniowane formaty. Każdy z własnym przebiegiem, czasem i głębią. Bez abonamentu, bez pakietów — wybieramy to, co pasuje do Twoich potrzeb.</p>
+    </div>
+
+    <div class="services-list" id="servicesList">
+      <div class="service reveal" data-open="false">
+        <span class="idx">I</span>
+        <h3><span data-i18n="svc1.h3">Zakupy podstawowe</span><span class="pl" data-i18n="svc1.sub">Shopping podstawowy</span></h3>
+        <div class="body">
+          <p class="desc" data-i18n="svc1.desc">Dla kompletnej, idealnej garderoby. Rozmowa poznawcza, określenie celów i budżetu, pre-shopping po mojej stronie. Dzień zakupów do sześciu godzin, zakończony kolażami zestawów łączących nowe rzeczy z tym, co już masz.</p>
+          <div class="for" data-i18n="svc1.for">Pełna garderoba od podstaw</div>
+        </div>
+        <div class="process">
+          <div class="step"><span class="n">— I</span><h4 data-i18n="svc1.s1h">Przygotowanie</h4><p data-i18n="svc1.s1p">Rozmowa, referencje, lista zakupów, akceptacja budżetu.</p></div>
+          <div class="step"><span class="n">— II</span><h4 data-i18n="svc1.s2h">Realizacja</h4><p data-i18n="svc1.s2p">Pre-shopping po mojej stronie · dzień zakupów do 6 h razem.</p></div>
+          <div class="step"><span class="n">— III</span><h4 data-i18n="svc1.s3h">Podsumowanie</h4><p data-i18n="svc1.s3p">Kolaże zestawów łączące nowe rzeczy z obecną garderobą.</p></div>
+        </div>
+      </div>
+
+      <div class="service reveal" data-open="false">
+        <span class="idx">II</span>
+        <h3><span data-i18n="svc2.h3">Zakupy ekspresowe</span><span class="pl" data-i18n="svc2.sub">Express</span></h3>
+        <div class="body">
+          <p class="desc" data-i18n="svc2.desc">Ten sam schemat, krótszy czas. Skupiony na sezonowej kapsule: kilka idealnie dobranych rzeczy, które działają od razu. Idealne przy jasnym celu i ograniczonym czasie.</p>
+          <div class="for" data-i18n="svc2.for">Kapsuła sezonowa · szybki efekt</div>
+        </div>
+        <div class="process">
+          <div class="step"><span class="n">— I</span><h4 data-i18n="svc2.s1h">Briefing</h4><p data-i18n="svc2.s1p">30-min call · okazja, braki, paleta.</p></div>
+          <div class="step"><span class="n">— II</span><h4 data-i18n="svc2.s2h">Termin</h4><p data-i18n="svc2.s2p">Precyzyjny wybór · 2–3 butiki · maksymalnie dopasowane.</p></div>
+          <div class="step"><span class="n">— III</span><h4 data-i18n="svc2.s3h">Kapsuła</h4><p data-i18n="svc2.s3p">5–8 kluczowych rzeczy · trzy gotowe zestawy.</p></div>
+        </div>
+      </div>
+
+      <div class="service reveal" data-open="false">
+        <span class="idx">III</span>
+        <h3><span data-i18n="svc3.h3">Przegląd garderoby</span><span class="pl" data-i18n="svc3.sub">Audyt</span></h3>
+        <div class="body">
+          <p class="desc" data-i18n="svc3.desc">Wizyta u Ciebie. Każda rzecz z aktualnego sezonu pod lupą: zostaje, do naprawy, do oddania. Następnie powstają nowe zestawy z tego, co już masz — często zanim wydasz choć złotówkę na nowe.</p>
+          <div class="for" data-i18n="svc3.for">Optymalizacja tego, co masz</div>
+        </div>
+        <div class="process">
+          <div class="step"><span class="n">— I</span><h4 data-i18n="svc3.s1h">Telefon</h4><p data-i18n="svc3.s1p">Ustalenie celu i fokusu sezonowego.</p></div>
+          <div class="step"><span class="n">— II</span><h4 data-i18n="svc3.s2h">Wizyta</h4><p data-i18n="svc3.s2p">Detaliczny przegląd · kroje · dopasowanie.</p></div>
+          <div class="step"><span class="n">— III</span><h4 data-i18n="svc3.s3h">Nowy porządek</h4><p data-i18n="svc3.s3p">Sortowanie · zachowaj/napraw/oddaj · świeże kombinacje.</p></div>
+        </div>
+      </div>
+
+      <div class="service reveal" data-open="false">
+        <span class="idx">IV</span>
+        <h3><span data-i18n="svc4.h3">Stylizacja na wydarzenie</span><span class="pl" data-i18n="svc4.sub">Event</span></h3>
+        <div class="body">
+          <p class="desc" data-i18n="svc4.desc">Na ten jeden występ, który się liczy. Gala, ślub, keynote, sesja. Kompletny projekt stylizacji wraz z zakupami w centrum handlowym lub showroomie — adekwatnie i jednocześnie komfortowo.</p>
+          <div class="for" data-i18n="svc4.for">Jeden występ z efektem WOW</div>
+        </div>
+        <div class="process">
+          <div class="step"><span class="n">— I</span><h4 data-i18n="svc4.s1h">Briefing</h4><p data-i18n="svc4.s1p">Miejsce, dresscode, wrażenie · rama budżetu.</p></div>
+          <div class="step"><span class="n">— II</span><h4 data-i18n="svc4.s2h">Zakupy</h4><p data-i18n="svc4.s2p">Razem · showroom lub centrum handlowe.</p></div>
+          <div class="step"><span class="n">— III</span><h4 data-i18n="svc4.s3h">Finisz</h4><p data-i18n="svc4.s3p">Buty, dodatki, proporcje · ostatnia przymiarka.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— GALLERY ———————————————————— -->
+<section id="gallery" data-screen-label="04 Galeria">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="gal.num">03 — Cases</span>
+        <h2 class="reveal" data-i18n="gal.h2">Przed. <em>Po.</em></h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="gal.lede">Żadnego rebrandingu człowieka — tylko tłumaczenie tego, co już jest, na właściwy język. Przeciągnij suwak, żeby zobaczyć różnicę.</p>
+    </div>
+
+    <div class="gallery-tabs">
+      <button class="active" data-tab="grzegorz">Grzegorz<em data-i18n="gal.tab1em">Case 01</em></button>
+      <button data-tab="kamil">Kamil<em data-i18n="gal.tab2em">Case 02</em></button>
+    </div>
+
+    <!-- Case 1: Grzegorz before/after slider -->
+    <div class="case" id="case-grzegorz">
+      <div class="ba-nav">
+        <div class="caption" data-i18n="gal.caption">Granatowy płaszcz, niebieskie jeansy, ciemne mokasyny <em>→ 5 reinterpretacji</em></div>
+        <div class="ba-controls">
+          <button id="baPrev" aria-label="Previous"><svg viewBox="0 0 14 14" fill="none"><path d="M9 2 4 7l5 5" stroke="currentColor" stroke-width="1.2"/></svg></button>
+          <span class="counter" id="baCounter"><b>01</b> · 05</span>
+          <button id="baNext" aria-label="Next"><svg viewBox="0 0 14 14" fill="none"><path d="m5 2 5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></button>
+        </div>
+      </div>
+      <div class="ba-slider" id="baSlider">
+        <img id="baBefore" src="assets/kamil-1.jpg" alt="Przed" style="object-position:0 center;clip-path:inset(0 50% 0 0)">
+        <img id="baAfter" class="ba-after" src="assets/kamil-1.jpg" alt="Po" style="object-position:100% center">
+        <div class="ba-label before" data-i18n="gal.before">Przed</div>
+        <div class="ba-label after" data-i18n="gal.after">Po</div>
+        <div class="ba-handle" id="baHandle"></div>
+      </div>
+      <div class="ba-thumbs" id="baThumbs">
+        <button class="active" data-i="0"><img src="assets/kamil-1.jpg"></button>
+        <button data-i="1"><img src="assets/kamil-2.jpg"></button>
+        <button data-i="2"><img src="assets/kamil-3.jpg"></button>
+        <button data-i="3"><img src="assets/kamil-4.jpg"></button>
+        <button data-i="4"><img src="assets/kamil-5.jpg"></button>
+      </div>
+    </div>
+
+    <!-- Case 2: Kamil editorial -->
+    <div class="case" id="case-kamil" style="display:none">
+      <div class="editorial">
+        <figure><img src="assets/grzegorz-1.jpg" alt="Grzegorz — Editorial"><figcaption><span>Lifestyle · Smart Casual</span><em>Plate 01</em></figcaption></figure>
+        <figure><img src="assets/grzegorz-2.jpg" alt="Grzegorz — Editorial"><figcaption><span>Showroom · Fitting</span><em>Plate 02</em></figcaption></figure>
+      </div>
+      <p style="margin-top:30px;max-width:600px;font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.4;font-style:italic;color:#2a2420"><span data-i18n="gal.grzline1">Granatowy hoodie · beżowe chinosy · zamszowe sneakersy.</span> <span style="color:var(--cognac-deep)" data-i18n="gal.grzline2">Quiet luxury jako język codzienności.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— TESTIMONIALS ———————————————————— -->
+<section id="voices" data-screen-label="05 Opinie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="vc.num">04 — Opinie</span>
+        <h2 class="reveal" data-i18n="vc.h2">Co mówią<br><em>klienci.</em></h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="vc.lede">Bez ghostwriterów, bez marketingowych frazesów. Poniższe cytaty pochodzą z sesji w Warszawie i zdalnie — za pisemną zgodą klientów.</p>
+    </div>
+
+    <div class="voices-grid">
+      <div class="voice reveal">
+        <span class="q">"</span>
+        <blockquote data-i18n="vc.q1">„Po pół dnia z Natalią wiem więcej o krojach niż po dwudziestu latach zakupów."</blockquote>
+        <div class="attr"><div class="avatar">K</div><div><div class="name">Kamil N.</div><div class="role" data-i18n="vc.r1">Zarząd · 35</div></div></div>
+      </div>
+      <div class="voice reveal d1">
+        <span class="q">"</span>
+        <blockquote data-i18n="vc.q2">„Pełna szafa, nic do ubrania. Po przeglądzie mam półpustą szafę i piętnaście zestawów, które naprawdę działają."</blockquote>
+        <div class="attr"><div class="avatar">G</div><div><div class="name">Grzegorz M.</div><div class="role" data-i18n="vc.r2">Przedsiębiorca · 52</div></div></div>
+      </div>
+      <div class="voice reveal d2">
+        <span class="q">"</span>
+        <blockquote data-i18n="vc.q3">„Czuję się w tych rzeczach jak ja sam — tylko ostrzejsza wersja."</blockquote>
+        <div class="attr"><div class="avatar">P</div><div><div class="name">Paweł T.</div><div class="role" data-i18n="vc.r3">Adwokat · 42</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— WHY ———————————————————— -->
+<section id="why" data-screen-label="06 Dlaczego">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="why.num">05 — Dlaczego mi zaufać</span>
+        <h2 class="reveal" data-i18n="why.h2">Pięć powodów,<br>które <em>zostają.</em></h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="why.lede">Quiet Luxury to nie trend — to postawa. Te pięć zasad niesie każdy projekt.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-list">
+        <div class="why-item reveal"><span class="num">01</span><div><h3 data-i18n="why.1h">Indywidualne podejście</h3><p data-i18n="why.1p">Na podstawie twojego stylu życia, celów i osobowości — nie szablonu.</p></div></div>
+        <div class="why-item reveal d1"><span class="num">02</span><div><h3 data-i18n="why.2h">Maksymalna oszczędność czasu</h3><p data-i18n="why.2p">Przemyślany proces, który zabiera ci godziny i oddaje jasność.</p></div></div>
+        <div class="why-item reveal d2"><span class="num">03</span><div><h3 data-i18n="why.3h">Rozwiązania szyte na miarę</h3><p data-i18n="why.3p">Dopasowane do twojego wizerunku, ambicji i codzienności — nie do trendów.</p></div></div>
+        <div class="why-item reveal d3"><span class="num">04</span><div><h3 data-i18n="why.4h">Europejska estetyka</h3><p data-i18n="why.4p">W duchu quiet luxury — powściągliwość, jakość tkanin, proporcja.</p></div></div>
+        <div class="why-item reveal d4"><span class="num">05</span><div><h3 data-i18n="why.5h">Uwaga na każdy detal</h3><p data-i18n="why.5p">Długość nogawki. Wysokość kołnierza. Odcień butów. Różnica między dobrze a perfekcyjnie.</p></div></div>
+      </div>
+
+      <aside class="why-motto reveal d2">
+        <span class="tag" data-i18n="why.mottoTag">Motto</span>
+        <h3 data-i18n="why.motto">Look<br>nie jest <em>przypadkiem.</em><br>Jest <em>decyzją.</em></h3>
+        <div class="foot"><span>— N.K.</span><em>Warszawa</em></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— FAQ ———————————————————— -->
+<section id="faq" data-screen-label="07 FAQ">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="faq.num">06 — FAQ</span>
+        <h2 class="reveal" data-i18n="faq.h2">Częste<br><em>pytania.</em></h2>
+      </div>
+      <p class="lede reveal d1" data-i18n="faq.lede">To, o co pyta się zwykle przed pierwszą wiadomością. Czegoś brakuje? Napisz wprost na WhatsApp.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q1">Jak wygląda pierwsza konsultacja — i ile kosztuje?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a1">Pierwsza konsultacja to ok. 30-minutowa rozmowa telefoniczna lub wideo. Omawiamy cele, styl życia, formaty i budżet. Spotkanie poznawcze jest bezpłatne i niezobowiązujące.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q2">Nie interesuję się szczególnie modą. Czy ta oferta jest dla mnie?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a2">Właśnie dla ciebie. Większość moich klientów nie chce wyglądać modnie — chcą wyglądać adekwatnie, obecnie i pewnie, bez codziennego myślenia o tym. Po to jest ta współpraca.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q3">Muszę mieszkać w Warszawie? Czy Natalia przyjeżdża do innych miast?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a3">Przede wszystkim Warszawa. Inne polskie miasta na życzenie — z ryczałtem za dojazd. Konsultacje zdalne przez video-call działają równorzędnie — na całym świecie.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q4">Ile trwa dzień zakupów?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a4">Zakupy podstawowe do sześciu godzin, ekspresowe trzy-cztery. Pre-shopping (wybór butików, rezerwacje) dzieje się wcześniej bez ciebie — dołączasz, gdy jest to efektywne.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q5">Kto ostatecznie decyduje, co kupujemy?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a5">Zawsze ty. Ja pokazuję, uzasadniam, przedstawiam alternatywy — kupujesz ty. Nic nie trafia do torby wbrew twojej woli.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q6">W jakich butikach robimy zakupy?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a6">W zależności od budżetu i okazji: premium-mainstream (Boss, Boggi, Zegna Outlet), flagowe butiki, wybrane showroomy w Warszawie. Na specjalne okazje również krawiectwo miarowe. Brak stałych partnerów, brak prowizji — tylko to, co pasuje do ciebie.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q7">Czy mogę kupić usługę w prezencie?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a7">Tak. Bony na każdy rodzaj usługi — na życzenie z personalną kartą. Ważne dwanaście miesięcy.</p></div></details>
+
+      <details class="faq-item"><summary class="faq-q"><span data-i18n="faq.q8">W jakich językach prowadzona jest konsultacja?</span><span class="ico"></span></summary><div class="faq-a"><p data-i18n="faq.a8">Polski, angielski, rosyjski — w pełni. Niemiecki na życzenie, pisemnie z nieco dłuższym czasem reakcji.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ———————————————————— CONTACT ———————————————————— -->
+<section id="contact" data-screen-label="08 Kontakt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="num" data-i18n="ct.num">07 — Kontakt</span>
+      </div>
+    </div>
+    <h2 class="contact-hero reveal" data-i18n="ct.hero">Zbudujmy<br>twój <em>look.</em></h2>
+
+    <div class="contact-grid">
+      <div class="channels">
+        <a href="https://wa.me/48792476648" class="channel">
+          <span class="k" data-i18n="ct.wk">WhatsApp</span>
+          <span class="v">+48 792 476 648</span>
+          <span class="arr">→</span>
+        </a>
+        <a href="https://instagram.com/nataliakopaczstylistka" class="channel">
+          <span class="k" data-i18n="ct.ik">Instagram</span>
+          <span class="v">@nataliakopaczstylistka</span>
+          <span class="arr">→</span>
+        </a>
+        <a href="mailto:nataliakopaczmakeup@gmail.com" class="channel">
+          <span class="k" data-i18n="ct.ek">E-mail</span>
+          <span class="v">nataliakopaczmakeup@gmail.com</span>
+          <span class="arr">→</span>
+        </a>
+      </div>
+
+      <aside class="service-box reveal d1">
+        <div class="t" data-i18n="ct.boxT">Obszar działania</div>
+        <h4 data-i18n="ct.boxH">Warszawa <em>na miejscu.</em><br>Konsultacje <em>online na świecie.</em></h4>
+        <p data-i18n="ct.boxP">Osobiste zakupy i wizyty w Warszawie i okolicach. Analiza garderoby, budowanie looków i towarzyszenie w zakupach online — przez video-call ze screensharingiem — wszędzie.</p>
+        <div class="row">
+          <span class="chip">PL</span>
+          <span class="chip">RU</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span class="mark">Natalia Kopacz</span>
+    <span data-i18n="ft.copy">© 2026 · Warszawa · nataliakopaczstylistka.pl</span>
+    <span data-i18n="ft.legal">Impressum · Polityka prywatności</span>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+
+<script>
+  // nav scroll
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 30));
+
+  // mobile nav
+  const burger = document.getElementById('burger');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileClose = document.getElementById('mobileClose');
+  burger.addEventListener('click', () => mobileNav.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+  // services toggle
+  document.querySelectorAll('#servicesList .service').forEach(s => {
+    s.addEventListener('click', () => {
+      const wasOpen = s.dataset.open === 'true';
+      document.querySelectorAll('#servicesList .service').forEach(x => x.dataset.open = 'false');
+      s.dataset.open = wasOpen ? 'false' : 'true';
+    });
+  });
+
+  // reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -80px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // gallery tabs
+  const tabs = document.querySelectorAll('.gallery-tabs button');
+  tabs.forEach(b => b.addEventListener('click', () => {
+    tabs.forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const t = b.dataset.tab;
+    document.getElementById('case-kamil').style.display = t === 'kamil' ? '' : 'none';
+    document.getElementById('case-grzegorz').style.display = t === 'grzegorz' ? '' : 'none';
+  }));
+
+  // ———————————— Before/After Slider ————————————
+  const kamilImages = [
+    'assets/kamil-1.jpg','assets/kamil-2.jpg','assets/kamil-3.jpg','assets/kamil-4.jpg','assets/kamil-5.jpg'
+  ];
+  const slider = document.getElementById('baSlider');
+  const beforeEl = document.getElementById('baBefore');
+  const afterEl = document.getElementById('baAfter');
+  const handle = document.getElementById('baHandle');
+  const counter = document.getElementById('baCounter');
+  const thumbs = document.querySelectorAll('#baThumbs button');
+  let cur = 0;
+  let pct = 50;
+
+  // Kamil images contain BOTH before (left) and after (right) halves in one photo.
+  // We split in CSS by clipping/positioning: before half uses left 50%, after half uses right 50%.
+  function loadPair(i){
+    cur = i;
+    beforeEl.src = kamilImages[i];
+    afterEl.src = kamilImages[i];
+    thumbs.forEach(t => t.classList.toggle('active', +t.dataset.i === i));
+    counter.innerHTML = `<b>${String(i+1).padStart(2,'0')}</b> · 05`;
+    setSplit(50);
+  }
+  function setSplit(p){
+    pct = Math.max(5, Math.min(95, p));
+    // before image shows LEFT HALF of photo (stylist's "before" side)
+    beforeEl.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    beforeEl.style.objectPosition = `0% center`;
+    // scale the before image so its full content is in left-half of frame
+    beforeEl.style.transformOrigin = '0 50%';
+    // after shows RIGHT HALF
+    afterEl.style.clipPath = `inset(0 0 0 ${pct}%)`;
+    afterEl.style.objectPosition = `100% center`;
+    handle.style.left = pct + '%';
+  }
+
+  // For the kamil source images (which are side-by-side collages), we reveal the corresponding half.
+  // CSS clip-path already hides the other half. The "split" is the visible boundary.
+  // Visually: left of handle = original (left half of photo), right of handle = styled (right half of photo).
+
+  function onMove(clientX){
+    const r = slider.getBoundingClientRect();
+    const p = ((clientX - r.left) / r.width) * 100;
+    setSplit(p);
+  }
+  let dragging = false;
+  slider.addEventListener('mousedown', e => { dragging = true; onMove(e.clientX); });
+  addEventListener('mousemove', e => { if (dragging) onMove(e.clientX); });
+  addEventListener('mouseup', () => dragging = false);
+  slider.addEventListener('touchstart', e => { dragging = true; onMove(e.touches[0].clientX); }, {passive:true});
+  slider.addEventListener('touchmove', e => { if (dragging) onMove(e.touches[0].clientX); }, {passive:true});
+  slider.addEventListener('touchend', () => dragging = false);
+
+  thumbs.forEach(t => t.addEventListener('click', () => loadPair(+t.dataset.i)));
+  document.getElementById('baPrev').addEventListener('click', () => loadPair((cur + 4) % 5));
+  document.getElementById('baNext').addEventListener('click', () => loadPair((cur + 1) % 5));
+
+  // smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const t = document.querySelector(id);
+        if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+      }
+    });
+  });
+
+  loadPair(0);
+</script>
+
+</body>
+</html>
