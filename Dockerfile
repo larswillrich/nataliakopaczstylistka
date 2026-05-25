@@ -3,9 +3,8 @@ FROM nginx:1.27-alpine
 RUN rm -rf /usr/share/nginx/html/*
 
 COPY website/index.html /usr/share/nginx/html/index.html
-COPY ["website/Natalia Kopacz — Personal Men's Stylist · Warszawa.html", "/usr/share/nginx/html/natalia-kopacz.html"]
-
-COPY ["website/Natalia Kopacz — Personal Men's Stylist · Warszawa_files/", "/usr/share/nginx/html/assets/"]
+COPY website/natalia-kopacz.html /usr/share/nginx/html/natalia-kopacz.html
+COPY website/assets/ /usr/share/nginx/html/assets/
 
 RUN cp /usr/share/nginx/html/assets/i18n.js /usr/share/nginx/html/i18n.js
 
