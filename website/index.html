@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Natalia Kopacz — Personal Men's Stylist · Warszawa</title>
 <meta name="description" content="Personal Men's Stylist w Warszawie. Styl, który mówi za ciebie — zanim ty powiesz pierwsze słowo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Natalia Kopacz — Personal Men's Stylist · Warszawa">
+<meta property="og:description" content="Personal Men's Stylist w Warszawie. Styl, który mówi za ciebie — zanim ty powiesz pierwsze słowo.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Italiana&family=Inter:wght@300;400;500;600&display=swap">
@@ -307,6 +313,9 @@
     <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
   </ul>
   <div class="right">
+    <div class="lang" role="group" aria-label="Język / Language">
+      <button type="button" data-lang="pl" class="active" aria-label="Polski">PL</button><span>/</span><button type="button" data-lang="ru" aria-label="Русский">RU</button>
+    </div>
     <a href="#contact" class="book-btn">
       <span data-i18n="nav.book">Umów się</span>
       <svg viewBox="0 0 12 12" fill="none"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1"/></svg>
@@ -490,26 +499,26 @@
         </div>
       </div>
       <div class="ba-slider" id="baSlider">
-        <img id="baBefore" src="assets/kamil-1.jpg" alt="Przed" style="object-position:0 center;clip-path:inset(0 50% 0 0)">
-        <img id="baAfter" class="ba-after" src="assets/kamil-1.jpg" alt="Po" style="object-position:100% center">
+        <img loading="lazy" id="baBefore" src="assets/kamil-1.jpg" alt="Przed" style="object-position:0 center;clip-path:inset(0 50% 0 0)">
+        <img loading="lazy" id="baAfter" class="ba-after" src="assets/kamil-1.jpg" alt="Po" style="object-position:100% center">
         <div class="ba-label before" data-i18n="gal.before">Przed</div>
         <div class="ba-label after" data-i18n="gal.after">Po</div>
         <div class="ba-handle" id="baHandle"></div>
       </div>
       <div class="ba-thumbs" id="baThumbs">
-        <button class="active" data-i="0"><img src="assets/kamil-1.jpg"></button>
-        <button data-i="1"><img src="assets/kamil-2.jpg"></button>
-        <button data-i="2"><img src="assets/kamil-3.jpg"></button>
-        <button data-i="3"><img src="assets/kamil-4.jpg"></button>
-        <button data-i="4"><img src="assets/kamil-5.jpg"></button>
+        <button class="active" data-i="0"><img loading="lazy" src="assets/kamil-1.jpg" alt="Kamil — zdjęcie 1 z 5"></button>
+        <button data-i="1"><img loading="lazy" src="assets/kamil-2.jpg" alt="Kamil — zdjęcie 2 z 5"></button>
+        <button data-i="2"><img loading="lazy" src="assets/kamil-3.jpg" alt="Kamil — zdjęcie 3 z 5"></button>
+        <button data-i="3"><img loading="lazy" src="assets/kamil-4.jpg" alt="Kamil — zdjęcie 4 z 5"></button>
+        <button data-i="4"><img loading="lazy" src="assets/kamil-5.jpg" alt="Kamil — zdjęcie 5 z 5"></button>
       </div>
     </div>
 
     <!-- Case 2: Kamil editorial -->
     <div class="case" id="case-kamil" style="display:none">
       <div class="editorial">
-        <figure><img src="assets/grzegorz-1.jpg" alt="Grzegorz — Editorial"><figcaption><span>Lifestyle · Smart Casual</span><em>Plate 01</em></figcaption></figure>
-        <figure><img src="assets/grzegorz-2.jpg" alt="Grzegorz — Editorial"><figcaption><span>Showroom · Fitting</span><em>Plate 02</em></figcaption></figure>
+        <figure><img loading="lazy" src="assets/grzegorz-1.jpg" alt="Grzegorz — Editorial"><figcaption><span>Lifestyle · Smart Casual</span><em>Plate 01</em></figcaption></figure>
+        <figure><img loading="lazy" src="assets/grzegorz-2.jpg" alt="Grzegorz — Editorial"><figcaption><span>Showroom · Fitting</span><em>Plate 02</em></figcaption></figure>
       </div>
       <p style="margin-top:30px;max-width:600px;font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.4;font-style:italic;color:#2a2420"><span data-i18n="gal.grzline1">Granatowy hoodie · beżowe chinosy · zamszowe sneakersy.</span> <span style="color:var(--cognac-deep)" data-i18n="gal.grzline2">Quiet luxury jako język codzienności.</span></p>
     </div>
@@ -657,7 +666,7 @@
   </div>
 </footer>
 
-<script src="i18n.js"></script>
+<script src="assets/i18n.js"></script>
 
 <script>
   // nav scroll
@@ -753,6 +762,11 @@
   thumbs.forEach(t => t.addEventListener('click', () => loadPair(+t.dataset.i)));
   document.getElementById('baPrev').addEventListener('click', () => loadPair((cur + 4) % 5));
   document.getElementById('baNext').addEventListener('click', () => loadPair((cur + 1) % 5));
+
+  // language switcher (translations live in assets/i18n.js)
+  document.querySelectorAll('.lang button').forEach(b => {
+    b.addEventListener('click', () => { if (window.__setLang) window.__setLang(b.dataset.lang); });
+  });
 
   // smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(a => {

@@ -6,9 +6,11 @@ COPY website/index.html /usr/share/nginx/html/index.html
 COPY website/natalia-kopacz.html /usr/share/nginx/html/natalia-kopacz.html
 COPY website/assets/ /usr/share/nginx/html/assets/
 
-RUN cp /usr/share/nginx/html/assets/i18n.js /usr/share/nginx/html/i18n.js
+# Make files readable by nginx regardless of the local file mode (e.g. 0600 on a developer machine).
+RUN chmod -R a+rX /usr/share/nginx/html
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY nginx/security-headers.conf /etc/nginx/snippets/security-headers.conf
 
 EXPOSE 80
 

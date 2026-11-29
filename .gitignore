@@ -5,3 +5,12 @@ node_modules/
 *.log
 .env
 .env.local
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+
+# Local env files (keep examples tracked)
+.env.*
+!.env.example
